@@ -67,7 +67,7 @@ spiceprefix=X
 C {code_shown.sym} -127.5 -479.375 0 0 {name=Parameters only_toplevel=false value="
 .param mn_w=24u
 .param mp_w=72u"}
-C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_1.sym} 100 -284.375 0 0 {name=x1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_1.sym} 100 -284.375 0 0 {name=x1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} 140 -284.375 2 0 {name=p14 sig_type=std_logic lab=gated_controlb}
 C {lab_wire.sym} 240 -130 0 1 {name=p7 sig_type=std_logic lab=gated_controlb
 }

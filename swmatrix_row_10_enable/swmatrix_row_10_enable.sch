@@ -40,8 +40,8 @@ C {iopin.sym} -273.75 -126.25 0 1 {name=p12 lab=VSSd
 }
 C {ipin.sym} -538.75 -105 0 0 {name=p13 lab=enable
 }
-C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/and2_1.sym} -472.5 86.25 0 0 {name=x6 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
-C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} -572.5 106.25 0 0 {name=x15 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/and2_1.sym} -472.5 86.25 0 0 {name=x6 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} -572.5 106.25 0 0 {name=x15 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} -612.5 106.25 2 1 {name=p14 sig_type=std_logic lab=enable}
 C {lab_pin.sym} -357.5 -146.25 0 0 {name=p15 sig_type=std_logic lab=enable}
 C {lab_pin.sym} -357.5 -166.25 0 0 {name=p3 sig_type=std_logic lab=phi_2}
@@ -49,8 +49,8 @@ C {lab_pin.sym} -355 -186.25 0 0 {name=p4 sig_type=std_logic lab=phi_1}
 C {iopin.sym} -538.75 -85 0 1 {name=p18 lab=clk
 }
 C {lab_pin.sym} -607.5 -23.75 2 1 {name=p19 sig_type=std_logic lab=clk}
-C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/and2_1.sym} -467.5 -3.75 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
-C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} -567.5 16.25 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/and2_1.sym} -467.5 -3.75 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} -567.5 16.25 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} -607.5 16.25 2 1 {name=p20 sig_type=std_logic lab=enable}
 C {lab_pin.sym} -612.5 66.25 2 1 {name=p21 sig_type=std_logic lab=D_in}
 C {lab_pin.sym} -407.5 -3.75 0 1 {name=p23 sig_type=std_logic lab=clock}

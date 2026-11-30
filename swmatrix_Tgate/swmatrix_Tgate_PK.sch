@@ -78,13 +78,13 @@ spiceprefix=X
 C {code_shown.sym} -127.5 -479.375 0 0 {name=Parameters only_toplevel=false value="
 .param mn_w=24u
 .param mp_w=72u"}
-C {gf180mcu_fd_sc_mcu9t5v0_symbols/inv_1.sym} 296.25 -284.375 0 0 {name=x1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {gf180mcu_fd_sc_mcu7t5v0_symbols/inv_1.sym} 296.25 -284.375 0 0 {name=x1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} 480 -283.75 0 0 {name=p14 sig_type=std_logic lab=gated_controlb}
 C {lab_wire.sym} 240 -130 0 0 {name=p7 sig_type=std_logic lab=gated_controlb
 }
 C {lab_wire.sym} -140 -130.625 0 0 {name=p5 sig_type=std_logic lab=gated_control}
-C {gf180mcu_fd_sc_mcu9t5v0_symbols/nand2_1.sym} -36.875 -281.875 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {gf180mcu_fd_sc_mcu7t5v0_symbols/nand2_1.sym} -36.875 -281.875 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {ipin.sym} -146.25 -301.875 0 0 {name=p4 lab=control}
 C {ipin.sym} -145 -260.625 0 0 {name=p6 lab=enable}
-C {gf180mcu_fd_sc_mcu9t5v0_symbols/inv_1.sym} 105 -283.75 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
+C {gf180mcu_fd_sc_mcu7t5v0_symbols/inv_1.sym} 105 -283.75 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} 232.5 -285.625 0 0 {name=p8 sig_type=std_logic lab=gated_control}
