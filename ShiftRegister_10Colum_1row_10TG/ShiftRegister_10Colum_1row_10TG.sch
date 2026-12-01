@@ -1,8 +1,9 @@
-v {xschem version=3.4.7 file_version=1.2}
+v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
 S {}
+F {}
 E {}
 T {This is a 10-stage shift register that controls
 10 transmission gates between the pin and each BUS.
@@ -15,7 +16,7 @@ N -69.375 -190 10.625 -190 {lab=D_in}
 N 310.625 -190 420.625 -190 {lab=Q[1:9],D_out}
 N -69.375 -130 10.625 -130 {lab=enable}
 N 310.625 -170 399.375 -170 {lab=gc[1:10]}
-C {ShiftReg_row_10_2/ShiftReg_row_10_2.sym} 160.625 -150 0 0 {name=xSR}
+C {ShiftRegister_10colum_1row/ShiftRegister_10colum_1row.sym} 160.625 -150 0 0 {name=xSR}
 C {iopin.sym} 310.625 -10 0 0 {name=p1 lab=pin}
 C {swmatrix_Tgate/swmatrix_Tgate.sym} 160.625 -10 0 0 {name=xTgates[1:10]}
 C {ipin.sym} -69.375 -150 0 0 {name=p2 lab=PHI_2

@@ -1,8 +1,9 @@
-v {xschem version=3.4.7 file_version=1.2}
+v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
 S {}
+F {}
 E {}
 T {D-Flip Flop
 - requires non-onverlapping clock
@@ -19,7 +20,6 @@ N 440 -0 460 -0 {lab=Q}
 N 440 -40 440 -0 {lab=Q}
 N -20 40 460 40 {lab=EN}
 C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/latq_1.sym} 120 -30 0 0 {name=xmain VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/latq_1.sym} 340 -30 0 0 {name=xsecondary VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {lab_wire.sym} 240 -40 0 0 {name=p1 sig_type=std_logic lab=out_m}
 C {ipin.sym} -20 -40 0 0 {name=p2 lab=D}
 C {ipin.sym} -20 0 0 0 {name=p3 lab=PHI_1}
@@ -36,3 +36,4 @@ C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_1.sym} 620 20 0 0 {name=x1 VGND=VSSd
 C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/nand2_1.sym} 520 20 2 1 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
 C {opin.sym} 660 20 0 0 {name=p8 lab=gated_control}
 C {ipin.sym} -20 40 0 0 {name=p9 lab=EN}
+C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/latq_1.sym} 340 -30 0 0 {name=xmain1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
