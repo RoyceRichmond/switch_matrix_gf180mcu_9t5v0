@@ -1,8 +1,9 @@
-v {xschem version=3.4.7 file_version=1.2}
+v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
 S {}
+F {}
 E {}
 T {Each row had a 10-stage shift register
 The output of the last stage is fed as input
@@ -25,7 +26,7 @@ C {iopin.sym} 540 50 0 0 {name=p1 lab=PIN[1:24]
 C {iopin.sym} 540 20 0 0 {name=p2 lab=BUS[1:10]
 
 }
-C {swmatrix_row_10/swmatrix_row_10.sym} 150 30 0 0 {name=xswmatrix_row[1:24]}
+C {ShiftRegister_10Colum_1row_10TG/ShiftRegister_10Colum_1row_10TG.sym} 150 30 0 0 {name=xswmatrix_row[1:24]}
 C {ipin.sym} -345 70 0 0 {name=p5 lab=D_in
 }
 C {lab_wire.sym} 360 -10 0 1 {name=p6 sig_type=std_logic lab=D_out_row[1:23],D_out}
