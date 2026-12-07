@@ -5,7 +5,12 @@ V {}
 S {}
 E {}
 T {3.3V Devices
-Default sizing should give 100 Ohm resistance} 105 -465.625 0 0 0.3 0.3 {}
+Default sizing should give 100 Ohm resistance
+
+.param mn_w=24u
+.param mp_w=72u"
+
+originalmente 72u, cambiado a 68u para evitar problemas de latchup} 105 -465.625 0 0 0.3 0.3 {}
 N -140 -130 -100 -130 {
 lab=gated_control}
 N -60 -190 -60 -160 {
@@ -38,7 +43,7 @@ C {iopin.sym} -100 -6.25 0 1 {name=p10 lab=VSSd
 }
 C {symbols/nfet_03v3.sym} -80 -130 2 1 {name=M1
 L=0.28u
-W=mn_w
+W=24u
 nf=6
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -52,7 +57,7 @@ spiceprefix=X
 }
 C {symbols/pfet_03v3.sym} 130 -130 0 1 {name=M2
 L=0.28u
-W=mp_w
+W=68
 nf=6
 m=1
 ad="'int((nf+1)/2) * W/nf * 0.18u'"
@@ -64,7 +69,8 @@ sa=0 sb=0 sd=0
 model=pfet_03v3
 spiceprefix=X
 }
-C {code_shown.sym} -127.5 -479.375 0 0 {name=Parameters only_toplevel=false value="
+C {code_shown.sym} -127.5 -479.375 0 0 {spice_ignore=true
+name=Parameters only_toplevel=false value="
 .param mn_w=24u
 .param mp_w=72u"}
 C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_1.sym} 100 -284.375 0 0 {name=x1 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
