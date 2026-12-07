@@ -67,7 +67,7 @@ C {devices/lab_wire.sym} -197.5 -747.5 0 0 {name=p3 sig_type=std_logic lab=VDDd}
 C {devices/code_shown.sym} -800 -960 0 0 {name=Models only_toplevel=false
 format="tcleval( @value )"
 value="
-.include /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice
+.include /foss/pdks/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu9t5v0/spice/gf180mcu_fd_sc_mcu9t5v0.spice
 .include $::180MCU_MODELS/design.ngspice
 .lib $::180MCU_MODELS/sm141064.ngspice typical
 "}
@@ -77,17 +77,17 @@ tclcommand="xschem raw_read $netlist_dir/tb_DFF_10.raw tran"
 }
 C {lab_wire.sym} -10 -770 0 0 {name=p22 sig_type=std_logic lab=data
 }
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 60 -770 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 60 -770 0 0 {name=x3 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {lab_wire.sym} 157.5 -770 0 0 {name=p23 sig_type=std_logic lab=datab
 
 }
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 210 -770 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 210 -770 0 0 {name=x2 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {lab_wire.sym} -10 -710 0 0 {name=p1 sig_type=std_logic lab=clock}
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 60 -710 0 0 {name=x4 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 60 -710 0 0 {name=x4 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {lab_wire.sym} 157.5 -710 0 0 {name=p4 sig_type=std_logic lab=clockb
 
 }
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 210 -650 0 0 {name=x5 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 210 -650 0 0 {name=x5 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {netlist.sym} -797.5 -422.5 0 0 {name=s1 value="
 .param VDD = 3.3
 
@@ -118,12 +118,12 @@ C {lab_wire.sym} 297.5 -750 0 0 {name=p5 sig_type=std_logic lab=clock_in
 
 }
 C {devices/lab_wire.sym} 90 -650 0 0 {name=p6 sig_type=std_logic lab=VSSd}
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 210 -710 0 0 {name=x6 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 210 -710 0 0 {name=x6 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {devices/lab_wire.sym} 620 -770 2 0 {name=p7 sig_type=std_logic lab=q[1:10]}
 C {devices/lab_wire.sym} 620 -750 2 0 {name=p8 sig_type=std_logic lab=gc[1:10]}
 C {lab_wire.sym} 307.5 -770 0 0 {name=p9 sig_type=std_logic lab=data_in
 }
-C {libs/gf180mcu_fd_sc_mcu7t5v0_symbols/inv_2.sym} 130 -650 0 0 {name=x8 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu7t5v0__ }
+C {libs/gf180mcu_fd_sc_mcu9t5v0_symbols/inv_2.sym} 130 -650 0 0 {name=x8 VGND=VSSd VNB=VDDd VPB=VSSd VPWR=VDDd prefix=gf180mcu_fd_sc_mcu9t5v0__ }
 C {devices/lab_wire.sym} 310 -710 0 0 {name=p19 sig_type=std_logic lab=EN}
 C {devices/lab_wire.sym} 170 -600 0 0 {name=p20 sig_type=std_logic lab=NEN}
 C {ShiftReg_row_10_2/ShiftReg_row_10_2.sym} 470 -730 0 0 {name=x9}
